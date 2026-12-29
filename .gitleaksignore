@@ -1,0 +1,59 @@
+# False positives: moduleKey is a ModulesGarden registration hash, not a credential.
+# Grouped by Secret ID (first 12 hex characters of the value's SHA-256).
+
+# 1855601014f5
+3faa9086f2ee2e54c870fc41ed63cce4ec3ad454:modules/addons/StormBilling/StormBilling.php:generic-api-key:135
+3faa9086f2ee2e54c870fc41ed63cce4ec3ad454:modules/addons/StormBilling/StormBilling.php:generic-api-key:165
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/addons/StormBilling/StormBilling.php:generic-api-key:135
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/addons/StormBilling/StormBilling.php:generic-api-key:165
+
+# 5f6dca82ce05
+3faa9086f2ee2e54c870fc41ed63cce4ec3ad454:modules/addons/LiquidAndStormWidget/LiquidAndStormWidget.php:generic-api-key:292
+3faa9086f2ee2e54c870fc41ed63cce4ec3ad454:modules/addons/LiquidAndStormWidget/LiquidAndStormWidget.php:generic-api-key:335
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/addons/LiquidAndStormWidget/LiquidAndStormWidget.php:generic-api-key:227
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/addons/LiquidAndStormWidget/LiquidAndStormWidget.php:generic-api-key:270
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/addons/LiquidAndStormWidget/hooks.php:generic-api-key:417
+
+# 711bc4dbb4b6
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebLoadBalancer/LiquidWebLoadBalancer.php:generic-api-key:935
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebLoadBalancer/LiquidWebLoadBalancer.php:generic-api-key:965
+
+# 7a5cd73d73a0
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemandLoadBalancer/StormOnDemandLoadBalancer.php:generic-api-key:941
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemandLoadBalancer/StormOnDemandLoadBalancer.php:generic-api-key:971
+
+# 8400901dbf4c
+3faa9086f2ee2e54c870fc41ed63cce4ec3ad454:modules/servers/LiquidWebSSL/LiquidWebSSL.php:generic-api-key:911
+3faa9086f2ee2e54c870fc41ed63cce4ec3ad454:modules/servers/LiquidWebSSL/LiquidWebSSL.php:generic-api-key:953
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebSSL/LiquidWebSSL.php:generic-api-key:911
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebSSL/LiquidWebSSL.php:generic-api-key:953
+
+# a77f503807be
+4d69565408a4a9c0b7860aaff5fa86365a8e654d:modules/servers/LiquidWeb/LiquidWeb.php:generic-api-key:3094
+4d69565408a4a9c0b7860aaff5fa86365a8e654d:modules/servers/LiquidWeb/LiquidWeb.php:generic-api-key:3123
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWeb/LiquidWeb.php:generic-api-key:3080
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWeb/LiquidWeb.php:generic-api-key:3109
+8b143a1a026821815ef4f909de3d2855b993d2c1:modules/servers/LiquidWeb/LiquidWeb.php:generic-api-key:3649
+8b143a1a026821815ef4f909de3d2855b993d2c1:modules/servers/LiquidWeb/LiquidWeb.php:generic-api-key:3678
+
+# ac3d4994b957
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemandSBS/StormOnDemandSBS.php:generic-api-key:534
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemandSBS/StormOnDemandSBS.php:generic-api-key:576
+
+# cfeb3741e03b
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemandPrivateParent/StormOnDemandPrivateParent.php:generic-api-key:2515
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemandPrivateParent/StormOnDemandPrivateParent.php:generic-api-key:2545
+
+# d24f9fd27dcf
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebPrivateParent/LiquidWebPrivateParent.php:generic-api-key:2521
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebPrivateParent/LiquidWebPrivateParent.php:generic-api-key:2552
+f399c1a1db66166414bf4fee1e071d335e136ebf:modules/servers/LiquidWebPrivateParent/LiquidWebPrivateParent.php:generic-api-key:2395
+f399c1a1db66166414bf4fee1e071d335e136ebf:modules/servers/LiquidWebPrivateParent/LiquidWebPrivateParent.php:generic-api-key:2426
+
+# f1ae8bf630c5
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemand/StormOnDemand.php:generic-api-key:3363
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/StormOnDemand/StormOnDemand.php:generic-api-key:3394
+
+# f430c1a93f96
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebSBS/LiquidWebSBS.php:generic-api-key:538
+709b4860ab21275378f1fd57856ccbdb78d0ffa6:modules/servers/LiquidWebSBS/LiquidWebSBS.php:generic-api-key:581
